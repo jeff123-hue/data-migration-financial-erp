@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Databases
+*.db
+
+# Python
+__pycache__/
+*.pyc
